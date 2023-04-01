@@ -12,7 +12,7 @@ await api.getVersusMatch(user1, user2, match_type);
 | --------- | ---- | -----------
 | user1 | ``string/number`` | id/username of the first user
 | user2 | ``string/number`` | id/username of the second user
-| match_type | ``number`` | type of match, ```1``` for casual, ```2``` for ranked, ```3``` for private
+| match_type | ``number`` | type of match (optional), ```1``` for casual, ```2``` for ranked, ```3``` for private
 
 ## Response
 
