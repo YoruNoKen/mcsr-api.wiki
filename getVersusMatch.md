@@ -1,4 +1,4 @@
-get a match between players
+returns an array of match(es) between players
 
 ## Function
 
