@@ -2,4 +2,4 @@ Welcome to the mcsr-api wiki!
 
 ### Functions
 
-[getVersusMatch]()
+[getVersusMatch](https://github.com/YoruNoKen/mcsr-api/wiki/getVersusMatch) | 
