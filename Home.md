@@ -2,7 +2,7 @@ Welcome to the mcsr-api wiki!
 
 ### Users
 
-[getUserStats](https://github.com/YoruNoKen/mcsr-api/wiki/getUserStats) | [getUserVersus](https://github.com/YoruNoKen/mcsr-api/wiki/getRecentMatch)
+[getUserStats](https://github.com/YoruNoKen/mcsr-api/wiki/getUserStats) | [getUserVersus](https://github.com/YoruNoKen/mcsr-api/wiki/getUserVersus)
 
 ### Matches
 
