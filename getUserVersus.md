@@ -4,13 +4,14 @@ returns a users array that contains of stats of players
 
 ```js
 const api = new MCSR();
-await api.getUserVersus(user);
+await api.getUserVersus(user1, user2);
 ```
 ## Parameters
 
 | Parameter | Type | Description
 | --------- | ---- | -----------
-| user | ``string/number`` | id/username of the user
+| user1 | ``string/number`` | id/username of the first user
+| user2 | ``string/number`` | id/username of the second user
 
 ## Response
 
