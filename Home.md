@@ -7,3 +7,7 @@ Welcome to the mcsr-api wiki!
 ### Matches
 
 [getRecentMatch](https://github.com/YoruNoKen/mcsr-api/wiki/getRecentMatch) | [getVersusMatch](https://github.com/YoruNoKen/mcsr-api/wiki/getVersusMatch) 
+
+### Leaderboard
+
+[getGlobalLeaderboard](https://github.com/YoruNoKen/mcsr-api/wiki/getLeaderboard)
