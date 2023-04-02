@@ -4,13 +4,13 @@ returns an array of match(es) of a player
 
 ```js
 const api = new MCSR();
-await api.getRecentMatch(user1,match_type);
+await api.getRecentMatch(user,match_type);
 ```
 ## Parameters
 
 | Parameter | Type | Description
 | --------- | ---- | -----------
-| user1 | ``string/number`` | id/username of the user
+| user | ``string/number`` | id/username of the user
 | match_type | ``number`` | type of match (optional), ```1``` for casual, ```2``` for ranked, ```3``` for private
 
 ## Response
