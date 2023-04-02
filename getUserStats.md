@@ -1,10 +1,10 @@
-returns a users array that contains of stats of players
+returns an object of stats of players
 
 ## Function
 
 ```js
 const api = new MCSR();
-await api.getUserVersus(user);
+await api.getUserStats(user);
 ```
 ## Parameters
 
@@ -16,33 +16,25 @@ await api.getUserVersus(user);
 
 ```typescript
 export interface response {
-  users: [
-    {
-      uuid: '2e6c1f6acd144b96a8502c019a68d6d4',
-      nickname: 'YoruNoKen',
-      badge: 0,
-      elo_rate: 819,
-      elo_rank: 671
-    },
-    {
-      uuid: '9a8e24df4c8549d696a6951da84fa5c4',
-      nickname: 'Feinberg',
-      badge: 3,
-      elo_rate: 1624,
-      elo_rank: 3
-    }
-  ],
-  win_count: {
-    '1': {
-      total: 0,
-      '2e6c1f6acd144b96a8502c019a68d6d4': 0,
-      '9a8e24df4c8549d696a6951da84fa5c4': 0
-    },
-    '2': {
-      total: 0,
-      '2e6c1f6acd144b96a8502c019a68d6d4': 0,
-      '9a8e24df4c8549d696a6951da84fa5c4': 0
-    }
-  }
+  uuid: '2e6c1f6acd144b96a8502c019a68d6d4',
+  nickname: 'YoruNoKen',
+  badge: 0,
+  elo_rate: 819,
+  elo_rank: 671,
+  created_time: 1678565056,
+  latest_time: 1680382507,
+  total_played: 36,
+  season_played: 17,
+  highest_winstreak: 2,
+  current_winstreak: 0,
+  prev_elo_rate: 897,
+  best_elo_rate: 928,
+  best_record_time: 1288748,
+  records: {
+    '1': { win: 0, lose: 0, draw: 0 },
+    '2': { win: 5, lose: 10, draw: 2 }
+  },
+  achievements: [],
+  linked_patreon: false
 }
 ```
