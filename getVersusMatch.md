@@ -4,7 +4,7 @@ returns an array of match(es) between players
 
 ```js
 const api = new MCSR();
-await api.getVersusMatch(user1, user2, match_type, { page, count });
+await api.getVersusMatch(user1, user2, { match_type, page, count });
 ```
 ## Parameters
 
