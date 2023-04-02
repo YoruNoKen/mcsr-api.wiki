@@ -4,7 +4,7 @@ returns an array of match(es) of a player
 
 ```js
 const api = new MCSR();
-await api.getRecentMatch(user,match_type);
+await api.getRecentMatch(user, match_type);
 ```
 ## Parameters
 
