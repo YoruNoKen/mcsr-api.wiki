@@ -4,7 +4,7 @@ returns an array of match(es) of a player
 
 ```js
 const api = new MCSR();
-await api.getRecentMatch(user, match_type);
+await api.getRecentMatch(user, match_type, { page, count });
 ```
 ## Parameters
 
@@ -12,6 +12,8 @@ await api.getRecentMatch(user, match_type);
 | --------- | ---- | -----------
 | user | ``string/number`` | id/username of the user
 | match_type | ``number`` | type of match (optional), ```1``` for casual, ```2``` for ranked, ```3``` for private
+| page | ``number`` | pagination of match list, should be integer with ``0`` from ``99``
+| count | ``number`` | count for matches each page, should be integer with ``1`` from ``50``
 
 ## Response
 
